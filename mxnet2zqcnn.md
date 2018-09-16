@@ -1,4 +1,4 @@
-** 成功将mxnet上的MobileFaceNet转成ZQCNN格式（不能保证其他模型也能转成功，ZQCNN还不支持很多Layer）。**
+**成功将mxnet上的MobileFaceNet转成ZQCNN格式（不能保证其他模型也能转成功，ZQCNN还不支持很多Layer)**
 
 第一步：编译出mxnet2zqcnn.exe
 
