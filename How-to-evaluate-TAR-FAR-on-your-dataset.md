@@ -24,7 +24,7 @@
 这样运行过程及最终结果都会写在log.txt里
 
 **注意1：**
-如果你想测caffe格式的模型，把`SampleFaceDatabaseZQCNN.exe`换成`SampleFaceDatabaseOpenCV.exe`, 参数`make_compact`换成`make112X112_compact`或者`make112X96_compact`
+如果你想测caffe格式的模型，把`SampleFaceDatabaseZQCNN.exe`换成`SampleFaceDatabaseOpenCV.exe`, 参数`make_compact`换成`make112X112_compact`或者`make112X96_compact`,`set blob_name=fc5`里fc5改成caffe模型的output layer name
 
 **注意2：**
 如果你要测的库有5万张图，需要50000 x 49999 / 2 x (4+1) x 3 Bytes = 17.46 GB的硬盘空间（还得考虑硬盘空间是不是连续）；
