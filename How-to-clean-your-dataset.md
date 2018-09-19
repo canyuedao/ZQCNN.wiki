@@ -1,6 +1,6 @@
 **（1）人脸检测与裁剪**
 
-SampleCropImagesForArcFaceFast.exe src_root dst_root max_thread_num strict_check
+`SampleCropImagesForArcFaceFast.exe src_root dst_root max_thread_num strict_check`
 
 参数说明：
 
@@ -16,7 +16,7 @@ strict_check: 请填1
 
 **（2）构造人脸库**
 
-SampleFaceDatabaseZQCNN.exe make database_root feats_file names_file proto_file model_file out_blob_name type max_thread_num
+`SampleFaceDatabaseZQCNN.exe make database_root feats_file names_file proto_file model_file out_blob_name type max_thread_num`
 
 参数说明：
 
@@ -40,11 +40,11 @@ max_thread_num: 准备用多少个线程
 
 只支持H=112，W=112和H=112，W=96的模型
 
-如果要用caffe格式的模型， 请用SampleFaceDatabaseOpenCV.exe 而且参数make必须改成make112X112或者make112X96
+如果要用caffe格式的模型， 请用SampleFaceDatabaseOpenCV.exe 而且参数make必须改成make112X112或者make112X96, out_blob_name要填caffe模型的output layer name
 
 **（3）筛选子集**
 
-SampleFaceDatabaseZQCNN.exe select_subset_desired_num out_file feats_file names_file desired_person_num desired_image_num similarity_thresh max_thread_num
+`SampleFaceDatabaseZQCNN.exe select_subset_desired_num out_file feats_file names_file desired_person_num desired_image_num similarity_thresh max_thread_num`
 
 参数说明：
 
@@ -68,7 +68,7 @@ max_thread_num:你准备用多少线程
 
 **（4）根据筛选的结果拷备图片**
 
-SampleFaceDatabaseZQCNN.exe copy_subset_to_fold list_file dst_fold
+`SampleFaceDatabaseZQCNN.exe copy_subset_to_fold list_file dst_fold`
 
 参数说明：
 
