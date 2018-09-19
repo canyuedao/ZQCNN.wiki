@@ -9,7 +9,7 @@
 
 `set blob_name=fc5`
 
-`set src_root=webface1000X50-112X112`
+`set src_root=webface1000X50`
 
 `set thread_num=10`
 
