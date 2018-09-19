@@ -80,4 +80,28 @@ dst_fold: 根据list_file把图片拷贝到这个文件夹，存放格式为dst_
 
 **如果你不想看上面这些东西，那就看下面**
 
+新建一个批处理文件比如说clean-112X112.bat， 用记事本/写字板/notepad++打开，填入以下
 
+`set src_root=CASIA-Webface`
+
+`set dst_root=webface1000X50`
+
+`set desired_person_num=1000`
+
+`set desired_image_num=50`
+
+`set proto_file=model\mobilefacenet-res4-8-16-4-dim512.zqparams`
+
+`set model_file=model\mobilefacenet-res4-8-16-4-dim512-emore.nchwbin`
+
+`set out_blob_name=fc5`
+
+`set thread_num=10`
+
+`SampleCropImagesForArcFaceFast.exe %src_root% %src_root%-112X112 %thread_num% 1`
+
+`SampleFaceDatabaseZQCNN.exe make %src_root%-112X112 crop.feats crop.names %proto_file% %model_file% %out_blob_name% 2 %thread_num%`
+
+`SampleFaceDatabaseZQCNN.exe select_subset_desired_num select_list.txt crop.feats crop.names %desired_person_num% %desired_image_num% 0.5 %thread_num%`
+
+`SampleFaceDatabaseZQCNN.exe copy_subset_to_fold select_list.txt %dst_root%`
