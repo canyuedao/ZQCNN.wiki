@@ -80,7 +80,7 @@ list_file：上一步生成的out_file
 
 dst_fold: 根据list_file把图片拷贝到这个文件夹，存放格式为dst_fold\person_name\xxx.jpg，会自动生成这个文件夹
 
-# 如果你不想看上面这些东西，那就看下面
+## 如果你不想看上面这些东西，那就看下面
 
 新建一个批处理文件比如说clean-112X112.bat， 用记事本/写字板/notepad++打开，填入以下
 
