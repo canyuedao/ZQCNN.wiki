@@ -13,16 +13,19 @@
 
 `set thread_num=10`
 
-`x64\Release\SampleFaceDatabaseZQCNN make_compact %src_root% tar-far-database.feats tar-far-database.names %proto_file% %model_file% %blob_name% 2 %thread_num%`
+`SampleFaceDatabaseZQCNN.exe make_compact %src_root% tar-far-database.feats tar-far-database.names %proto_file% %model_file% %blob_name% 2 %thread_num%`
 
-`x64\Release\SampleFaceDatabaseZQCNN compute_similarity_compact tar-far-score.raw tar-far-flag.raw tar-far-info.txt tar-far-database.feats tar-far-database.names %thread_num%`
+`SampleFaceDatabaseZQCNN.exe compute_similarity_compact tar-far-score.raw tar-far-flag.raw tar-far-info.txt tar-far-database.feats tar-far-database.names %thread_num%`
 
-`x64\Release\SampleFaceDatabaseZQCNN evaluate_tar_far tar-far-score.raw tar-far-flag.raw tar-far-info.txt`
+`SampleFaceDatabaseZQCNN.exe evaluate_tar_far tar-far-score.raw tar-far-flag.raw tar-far-info.txt`
 
 最终tar-far数据会在控制台显示。你也可以在cmd里运行
 `call evaluate-tar-far.bat>log.txt`
 这样运行过程及最终结果都会写在log.txt里
 
-**注意：**
+**注意1：**
+如果你想测caffe格式的模型，把SampleFaceDatabaseZQCNN.exe换成SampleFaceDatabaseOpenCV.exe, `参数make_compact换成make112X112_compact或者make112X96_compact`
+
+**注意2：**
 如果你要测的库有5万张图，需要50000 x 49999 / 2 x (4+1) x 3 Bytes = 17.46 GB的硬盘空间（还得考虑硬盘空间是不是连续）；
 如果你要测的库有10万张图，则需要约70 GB的硬盘空间（还得考虑硬盘空间是不是连续）；如果你要测的库有20万张图，则需要约280 GB的硬盘空间（还得考虑硬盘空间是不是连续）。
