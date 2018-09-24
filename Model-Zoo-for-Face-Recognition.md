@@ -14,6 +14,10 @@
 
 [webface5000X20 C++ crop](https://pan.baidu.com/s/1AoJkj_IhydkiyD1UGm8rDQ)
 
+[ZQCNN-Face-5000X20 C++ crop](https://pan.baidu.com/s/1Dnsurc9fg97Ku5Z0pETZ8Q)
+
+[ZQCNN-Face-12000_X_10-40 C++ crop](https://pan.baidu.com/s/1MW-PtCWBo0PInunAos5Fjg)
+
 |模型名称                                                                    |LFW精度(ZQCNN)                                     |耗时(ZQCNN)                        |备注           
 |------------                                                                | -------------                                     |------                             | ------------- 
 |[SphereFace04](https://pan.baidu.com/s/1-Bb6yuU3eAN6U2ZdVsC5Mg)             | 98.2%                                             | -                                 |不建议使用  
