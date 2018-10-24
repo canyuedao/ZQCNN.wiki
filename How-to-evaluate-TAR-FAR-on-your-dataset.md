@@ -139,7 +139,7 @@ dst_fold: 根据list_file把图片拷贝到这个文件夹，存放格式为dst_
 如果你想测caffe格式的模型，把`SampleFaceDatabaseZQCNN.exe`换成`SampleFaceDatabaseOpenCV.exe`, 参数`make_compact`换成`make112X112_compact`或者`make112X96_compact`,`set blob_name=fc5`里fc5改成caffe模型的output layer name
 
 **注意2：**
-参数quantization=0是用float存相似度，quantization=1是用short存相似度。如果是用float存，测的库有5万张图，需要50000 x 49999 / 2 x (4+1) x 3 Bytes = 17.46 GB的硬盘空间（还得考虑硬盘空间是不是连续），测的库有10万张图，则需要约70 GB的硬盘空间（还得考虑硬盘空间是不是连续），测的库有20万张图，则需要约280 GB的硬盘空间（还得考虑硬盘空间是不是连续）。如果是用short存，只需要40%的空间。
+参数quantization=0是用float存相似度，quantization=1是用short存相似度。如果是用float存，测的库有5万张图，需要50000 x 49999 / 2 x (4+1) x 3 Bytes = 17.46 GB的硬盘空间（还得考虑硬盘空间是不是连续），测的库有10万张图，则需要约70 GB的硬盘空间（还得考虑硬盘空间是不是连续），测的库有20万张图，则需要约280 GB的硬盘空间（还得考虑硬盘空间是不是连续）。如果是用short存，只需要60%的空间。
 
 **注意3：**
 注意最后那个ZQCNN-Face-12000_X_15-40的测试集有接近30万张图，即便是short存储，也需要370G左右的硬盘空间，排一次序需要10个小时（固态硬盘）这个量级。
