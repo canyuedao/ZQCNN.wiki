@@ -24,7 +24,7 @@
 |[MobileFaceNet-v1](https://pan.baidu.com/s/1b1g-hH7IWYxplY-XAvSz-Q)         |99.17%-99.37%                                      |单线程9-10ms, 四线程6-7ms，3.6GHz，MKL |我自己用insightface训练了一把 
 |[MobileFaceNet-GNAP](https://pan.baidu.com/s/1hv4lbYwSLlLiGK07FuJM5Q)       |99.38%-99.43%                            |单线程9-10ms, 四线程6-7ms，3.6GHz，MKL        |感谢YaqiLYU训练此模型                       
 |[ArcFace-r34](https://pan.baidu.com/s/1tRt6PxDg4UNv7yf9pMZ_LA)              |99.65%-99.70%                                      |单线程131ms，四线程53ms，3.6GHz，MKL              |这个模型是ms1m-refine-v1训练的            
-|[ArcFace-r34-v2](https://pan.baidu.com/s/1q3ZqQdjabDBESqbsxC7ESQ)           |99.73%-99.77%(matlab crop), 99.68-99.78%(C++ crop) |单线程131ms，四线程53ms，3.6GHz，MKL                |这个模型是ms1m-refine-v2训练的            
+|[ArcFace-r34-v2](https://pan.baidu.com/s/1q3ZqQdjabDBESqbsxC7ESQ)           |99.68%-99.78% |单线程131ms，四线程53ms，3.6GHz，MKL                |这个模型是ms1m-refine-v2训练的            
 |[ArcFace-r50](https://pan.baidu.com/s/1qOIhCauwZNTOCIM9eojPrA)              |99.75%-99.78%                                      |单线程175ms，四线程70ms, 3.6GHz, MKL                |这个模型是ms1m-refine-v1训练的            
 |[ArcFace-r100](https://pan.baidu.com/s/1PeujQbIqFfgARIYAdRt3pw)             |99.80%-99.82%                                      |单线程327ms，四线程125ms, 3.6GHz, MKL |这个模型是ms1m-refine-v1训练的 
 
