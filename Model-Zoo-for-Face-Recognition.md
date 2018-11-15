@@ -26,7 +26,7 @@
 |[ArcFace-r34](https://pan.baidu.com/s/1tRt6PxDg4UNv7yf9pMZ_LA)              |99.65%-99.70%                                      |单线程131ms，四线程53ms，3.6GHz，MKL              |这个模型是ms1m-refine-v1训练的            
 |[ArcFace-r34-v2](https://pan.baidu.com/s/1q3ZqQdjabDBESqbsxC7ESQ)           |99.68%-99.78% |单线程131ms，四线程53ms，3.6GHz，MKL                |这个模型是ms1m-refine-v2训练的            
 |[ArcFace-r50](https://pan.baidu.com/s/1qOIhCauwZNTOCIM9eojPrA)              |99.75%-99.78%                                      |单线程175ms，四线程70ms, 3.6GHz, MKL                |这个模型是ms1m-refine-v1训练的            
-|[ArcFace-r100](https://pan.baidu.com/s/1PeujQbIqFfgARIYAdRt3pw)             |99.80%-99.82%                                      |单线程327ms，四线程125ms, 3.6GHz, MKL |这个模型是ms1m-refine-v1训练的 
+|[ArcFace-r100](https://pan.baidu.com/s/1PeujQbIqFfgARIYAdRt3pw)             |99.80%-99.82%                                      |单线程327ms，四线程125ms, 3.6GHz, MKL |这个模型是ms1m-refine-v2训练的 
 
 |模型名称                                                                           |LFW精度(ZQCNN)                                      | LFW精度(OpenCV3.4.2)                              | LFW精度(minicaffe)                               |耗时 (ZQCNN)                       |备注           
 |------------                                                                       | -------------                                      |----------------------                             | ------------                                     |---------------------              | ------------- 
